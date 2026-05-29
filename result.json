@@ -1,0 +1,125 @@
+{
+  "results": {
+    "DPO_1k": {
+      "total_instances": 500,
+      "your_model_wins": 183,
+      "your_model_win_rate_pct": 36.6,
+      "base_model_wins": 185,
+      "base_model_win_rate_pct": 37.0,
+      "ties": 132,
+      "tie_rate_pct": 26.4,
+      "win_rate_incl_ties": 0.4980,
+      "win_rate_excl_ties": 0.4973
+    },
+    "DPO_5k": {
+      "total_instances": 500,
+      "your_model_wins": 186,
+      "your_model_win_rate_pct": 37.2,
+      "base_model_wins": 151,
+      "base_model_win_rate_pct": 30.2,
+      "ties": 163,
+      "tie_rate_pct": 32.6,
+      "win_rate_incl_ties": 0.5350,
+      "win_rate_excl_ties": 0.5519
+    },
+    "DPO_10k": {
+      "total_instances": 500,
+      "your_model_wins": 199,
+      "your_model_win_rate_pct": 39.8,
+      "base_model_wins": 140,
+      "base_model_win_rate_pct": 28.0,
+      "ties": 161,
+      "tie_rate_pct": 32.2,
+      "win_rate_incl_ties": 0.5590,
+      "win_rate_excl_ties": 0.5870
+    },
+    "ORPO_1k": {
+      "total_instances": 500,
+      "your_model_wins": 193,
+      "your_model_win_rate_pct": 38.6,
+      "base_model_wins": 165,
+      "base_model_win_rate_pct": 33.0,
+      "ties": 142,
+      "tie_rate_pct": 28.4,
+      "win_rate_incl_ties": 0.5280,
+      "win_rate_excl_ties": 0.5391
+    },
+    "ORPO_5k": {
+      "total_instances": 500,
+      "your_model_wins": 167,
+      "your_model_win_rate_pct": 33.4,
+      "base_model_wins": 166,
+      "base_model_win_rate_pct": 33.2,
+      "ties": 167,
+      "tie_rate_pct": 33.4,
+      "win_rate_incl_ties": 0.5010,
+      "win_rate_excl_ties": 0.5015
+    },
+    "ORPO_10k": {
+      "total_instances": 500,
+      "your_model_wins": 216,
+      "your_model_win_rate_pct": 43.2,
+      "base_model_wins": 150,
+      "base_model_win_rate_pct": 30.0,
+      "ties": 134,
+      "tie_rate_pct": 26.8,
+      "win_rate_incl_ties": 0.5660,
+      "win_rate_excl_ties": 0.5902
+    },
+    "KTO_1k": {
+      "total_instances": 500,
+      "your_model_wins": 190,
+      "your_model_win_rate_pct": 38.0,
+      "base_model_wins": 172,
+      "base_model_win_rate_pct": 34.4,
+      "ties": 138,
+      "tie_rate_pct": 27.6,
+      "win_rate_incl_ties": 0.5180,
+      "win_rate_excl_ties": 0.5249
+    },
+    "KTO_2k": {
+      "total_instances": 500,
+      "your_model_wins": 206,
+      "your_model_win_rate_pct": 41.2,
+      "base_model_wins": 153,
+      "base_model_win_rate_pct": 30.6,
+      "ties": 141,
+      "tie_rate_pct": 28.2,
+      "win_rate_incl_ties": 0.5530,
+      "win_rate_excl_ties": 0.5738
+    },
+    "KTO_5k": {
+      "total_instances": 500,
+      "your_model_wins": 196,
+      "your_model_win_rate_pct": 39.2,
+      "base_model_wins": 156,
+      "base_model_win_rate_pct": 31.2,
+      "ties": 148,
+      "tie_rate_pct": 29.6,
+      "win_rate_incl_ties": 0.5400,
+      "win_rate_excl_ties": 0.5568
+    },
+    "KTO_10k": {
+      "total_instances": 500,
+      "your_model_wins": 228,
+      "your_model_win_rate_pct": 45.6,
+      "base_model_wins": 137,
+      "base_model_win_rate_pct": 27.4,
+      "ties": 135,
+      "tie_rate_pct": 27.0,
+      "win_rate_incl_ties": 0.5910,
+      "win_rate_excl_ties": 0.6247
+    },
+    "KTO_20k": {
+      "total_instances": 500,
+      "your_model_wins": 276,
+      "your_model_win_rate_pct": 55.2,
+      "base_model_wins": 97,
+      "base_model_win_rate_pct": 19.4,
+      "ties": 127,
+      "tie_rate_pct": 25.4,
+      "win_rate_incl_ties": 0.6790,
+      "win_rate_excl_ties": 0.7399
+    }
+  }
+}
